@@ -1,0 +1,8 @@
+This simple wiki serves to lay out some simple housekeeping rules and will eventually contain a reference library for map editing.
+
+Contents:
+
+* Adding a new project
+* Downloading an existing project
+* Updating a project
+* Reference Library
