@@ -1,3 +1,3 @@
-**Adding a new project**  
-**Downloading an existing project**  
-**Updating a project**  
+***Adding a new project***  
+***Downloading an existing project***  
+***Updating a project***  
