@@ -3,6 +3,6 @@ This simple wiki serves to lay out some simple housekeeping rules and will event
 Contents:
 
 * [Adding a new project](Project-Management#adding-a-new-project)
-* Downloading an existing project
+* [Downloading an existing project](Project-Management#downloading-an-existing-project)
 * Updating a project
 * Reference Library
