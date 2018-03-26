@@ -28,3 +28,7 @@ Once you have finished working on a project, you should place all the work back 
 If you are going to work on a project, please talk to the other collaborators to clear up any conflicts of interest. Only one person should work on a project at a time otherwise one persons update will be overwritten by the other meaning lost work. We have clan discord and whatsapp so there really is no excuse for this happening.
 
 Each map folder contains a mission for that map. In this mission you will find all the objects currently on the map. The objects are arranged in layers with each layer representing an update. If you update the map please place your new objects into their own layer and save the mission. This should then be uploaded with the rest of the repo contents when you push your update.
+
+To get your objects into terrain builder, copy your objects layer into a fresh mission and select File->Export->Export to Terrain Builder. This will give you a list of text in a pop up box. Hit the copy button then paste the data into a .txt file. This data can then be imported into TB which will automatically add the relevant objects.
+
+One Important note on this, use only the clan mod pack, or ideally, no mods at all. Every object from a mod that you use must be mapped correctly into TB but also adds dependencies to your map which is undesirable.
