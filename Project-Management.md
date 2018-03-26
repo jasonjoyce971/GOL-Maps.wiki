@@ -26,3 +26,5 @@ Updating a project should be done through GitHub Desktop or GitBash if you're co
 Once you have finished working on a project, you should place all the work back into the GitHub repo folder on your system then push the update. This will then be merged on the main repo thus updating the data for all. This means that multiple collaborators can work on building a map.
 
 If you are going to work on a project, please talk to the other collaborators to clear up any conflicts of interest. Only one person should work on a project at a time otherwise one persons update will be overwritten by the other meaning lost work. We have clan discord and whatsapp so there really is no excuse for this happening.
+
+Each map folder contains a mission for that map. In this mission you will find all the objects currently on the map. The objects are arranged in layers with each layer representing an update. If you update the map please place your new objects into their own layer and save the mission. This should then be uploaded with the rest of the repo contents when you push your update.
